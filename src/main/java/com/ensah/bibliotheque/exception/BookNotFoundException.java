@@ -5,7 +5,6 @@ package com.ensah.bibliotheque.exception;
 public class BookNotFoundException extends RuntimeException {
 
     public BookNotFoundException(Long id) {
-        // Le message qui sera renvoyé au client
         super("Livre introuvable avec l'id " + id);
     }
 }

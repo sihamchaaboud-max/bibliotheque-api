@@ -2,7 +2,7 @@ package com.ensah.bibliotheque.model;
 
 import jakarta.validation.constraints.NotBlank;
 
-// Book représente UN livre de la bibliothèque
+// Book represente un livre de la biblio
 public class Book {
 
     // Les "attributs" : ce qu'un livre possède
@@ -16,11 +16,9 @@ public class Book {
 
     private int anneePublication;
 
-    // Constructeur vide : nécessaire pour transformer le JSON en Book
     public Book() {
     }
 
-    // Constructeur complet : pratique pour créer un livre rapidement
     public Book(Long id, String titre, String auteur, int anneePublication) {
         this.id = id;
         this.titre = titre;
@@ -28,8 +26,6 @@ public class Book {
         this.anneePublication = anneePublication;
     }
 
-    // Getters : pour LIRE un attribut
-    // Setters : pour MODIFIER un attribut
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 

@@ -23,7 +23,7 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(erreur);
     }
 
-    // Données invalides (titre vide, etc.) → code 400
+    // Données invalides (titre vide, etc.) : code 400
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<Map<String, Object>> donneesInvalides(MethodArgumentNotValidException e) {
         Map<String, String> champs = new LinkedHashMap<>();

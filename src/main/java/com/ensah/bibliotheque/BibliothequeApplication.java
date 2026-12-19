@@ -9,7 +9,7 @@ public class BibliothequeApplication {
 
     // main = le point de départ de tout programme Java
     public static void main(String[] args) {
-        // Démarre le serveur web (par défaut sur le port 8080)
+        // Démarre le serveur web 
         SpringApplication.run(BibliothequeApplication.class, args);
     }
 }
